@@ -1,0 +1,24 @@
+Student Information
+
+Name : Pinninti Ramana
+
+Roll Number : 21981A4643
+Favorite Linux Commands
+
+mkdir : Used to make a new directory
+
+cd : Used to change the current directory
+
+touch : Used to create new,empty file
+
+cat : Used to read a file
+
+nano : Used to edit files
+Recent Commands
+
+  119  cd linux_project
+  120  touch profile.txt commands.txt log.txt
+  121  nano profile.txt
+  122  nano commands.txt
+  123  nano log.txt
+=========THE MAGIC YOU ARE LOOKING FOR IS IN THE WORK YOU ARE AVOIDING=========

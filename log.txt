@@ -1,0 +1,7 @@
+Recent Commands
+
+  119  cd linux_project
+  120  touch profile.txt commands.txt log.txt
+  121  nano profile.txt
+  122  nano commands.txt
+  123  nano log.txt

@@ -1,0 +1,11 @@
+Favorite Linux Commands
+
+mkdir : Used to make a new directory
+
+cd : Used to change the current directory
+
+touch : Used to create new,empty file
+
+cat : Used to read a file
+
+nano : Used to edit files
